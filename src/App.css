@@ -1,0 +1,70 @@
+.person-card {
+  border: 1px solid #ccc;
+  padding: 16px;
+  margin-bottom: 12px;
+  border-radius: 8px;
+  max-width: 300px;
+}
+/* Button styling */
+button {
+  background-color: #4CAF50; /* nice green color */
+  color: white;              /* text color */
+  padding: 10px 20px;        /* top/bottom, left/right */
+  border: none;              /* remove default border */
+  border-radius: 5px;        /* rounded corners */
+  cursor: pointer;           /* pointer on hover */
+  font-size: 16px;           /* slightly bigger text */
+  transition: background-color 0.3s; /* smooth hover */
+}
+
+/* Hover effect */
+button:hover {
+  background-color: #45a049; /* slightly darker green on hover */
+}
+.App {
+  text-align: center; /* centers inline/inline-block children */
+}
+.cards-background {
+  background-color: #f0f8ff; /* light blue behind the cards */
+  padding: 40px;             /* spacing around the cards */
+  display: flex;
+  flex-direction: column;    /* stack vertically, or use row for horizontal */
+  align-items: center;       /* center horizontally */
+  gap: 20px;                 /* space between cards */
+  border-radius: 12px;       /* optional: rounded edges for the background */
+}
+.person-card {
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  padding: 10px;
+  width: 200px;       /* card width */
+  text-align: center;
+  margin: 10px;
+  display: inline-block; /* so multiple cards line up */
+  vertical-align: top;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.person-card img {
+  width: 100%;           /* fits image to card width */
+  height: 200px;         /* fixed height */
+  object-fit: cover;     /* crops or scales nicely */
+  border-radius: 8px;
+}
+.quote-card {
+  background-color: white;  /* card background */
+  padding: 20px;
+  border-radius: 10px;
+  max-width: 400px;
+  text-align: center;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.quote-text {
+  font-style: italic;
+  margin-bottom: 10px;
+}
+
+.quote-author {
+  font-weight: bold;
+}
